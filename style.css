@@ -598,6 +598,89 @@ img {
     box-shadow: 0 10px 25px rgba(26, 35, 126, 0.3);
 }
 
+/* Course Pricing Styles */
+.course-pricing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.old-price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #999999;
+    text-decoration: line-through;
+}
+
+.course-card.featured .old-price {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.new-price {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1a237e;
+}
+
+.course-card.featured .new-price {
+    color: #ffc107;
+}
+
+.promo-tag {
+    background: #ff5252;
+    color: #ffffff;
+    padding: 3px 12px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0%   { opacity: 1; }
+    50%  { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+/* Course Duration Styles */
+.course-duration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    padding: 10px 20px;
+    background: rgba(26, 35, 126, 0.08);
+    border-radius: 50px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.course-duration i {
+    color: #ffc107;
+    font-size: 14px;
+}
+
+.course-duration span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a237e;
+}
+
+.course-card.featured .course-duration {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.course-card.featured .course-duration span {
+    color: #ffffff;
+}
+
 /* ==============================
    WHY CHOOSE US SECTION
    ============================== */
@@ -998,6 +1081,10 @@ img {
         grid-template-columns: 1fr;
     }
 
+    .course-card.featured {
+        transform: translateY(0);
+    }
+
     .why-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1067,5 +1154,13 @@ img {
         width: 50px;
         height: 50px;
         font-size: 24px;
+    }
+
+    .new-price {
+        font-size: 24px;
+    }
+
+    .old-price {
+        font-size: 16px;
     }
 }
